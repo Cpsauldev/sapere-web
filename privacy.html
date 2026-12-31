@@ -18,7 +18,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}nav a{padding:10px 
 mark{background:#f5b94c;padding:0 4px}:focus-visible{outline:3px solid #f5b94c;outline-offset:2px}</style></head><body>
 <header><div><div class="top"><a class="brand" href="en.html"><svg viewBox="0 0 102 136" aria-hidden="true"><path d="M0 65V50Q2 2 52 0h50v14Q99 63 48 65Z" fill="#fff6e3"/><path d="M0 136v-15Q2 73 52 71h50v14q-3 49-54 51Z" fill="#f5b94c"/><path d="M22 47C44 4 41 33 44 41c5 14 21-9 26-14 4-3 8-5 13-8" fill="none" stroke="#1e2a5c" stroke-width="8" stroke-linecap="round"/></svg>Sapere</a><a class="lang" href="privacidad.html" lang="es" hreflang="es">Español</a></div><nav><a href="privacy.html" aria-current="page">Privacy policy</a><a href="legal.html">Legal notice</a></nav><h1>Privacy policy of Sapere</h1></div></header>
 <main>
-<p>Last changed on December 30, 2026.</p>
+<p>Last changed on December 31, 2026.</p>
 <p>This policy explains which data Sapere, the Android app for notebooks and books,
 processes, and what happens to it. It follows Regulation (EU) 2016/679 (GDPR) and
 the Spanish Organic Law 3/2018 (LOPDGDD).</p>
@@ -79,7 +79,7 @@ identifier of you or your device.</p>
 <ul>
 <li><strong>Purpose</strong>: to find and fix failures.</li>
 <li><strong>Legal basis</strong>: your consent (Article 6(1)(a) of the GDPR). You can withdraw it at
-  any time in Settings › Diagnostics › "Send crash reports". The app stops sending
+  any time in Settings › Privacy › Diagnostics › "Send crash reports". The app stops sending
   them at that moment, and deletes the ones that were waiting.</li>
 <li><strong>Retention</strong>: each report is deleted after 90 days at most.</li>
 </ul>
@@ -127,16 +127,18 @@ interest in offering the page securely (Article 6(1)(f) of the GDPR).</p>
 <h2>3. Which data goes to the services that you choose?</h2>
 <p>None of these features is on until you use it.</p>
 <h3>3.1. Syncing with Nextcloud</h3>
-<p>You choose the server. The app sends it your notebooks, encrypted on the device
-first, and so are their names. It also saves the key there, encrypted with your
-encryption password. Books aren't sent.</p>
+<p>You choose the server. The app sends it your notebooks, with their images, PDFs, and
+recordings, your books, with what you do in them, and a copy of the app's settings
+with the model of the device. Everything, also the names, is encrypted on the device
+first. It also saves the key there, encrypted with your encryption password.</p>
 <p>The server can see your user name, your IP address, how many files there are, their
 size, and when they change. The connection is always encrypted: the app only
 accepts servers with <code>https://</code>.</p>
 <h3>3.2. Syncing with Drime</h3>
 <p>If you connect your account, the app sends Drime your notebooks, with their images,
 PDFs, and recordings, and your books, with their cover, title, author, and shelf,
-where you are and when you opened them, the highlights, bookmarks, and notes.
+where you are and when you opened them, the highlights, bookmarks, and notes. It also
+sends a copy of the app's settings with the model of the device.
 Everything, also the names, is encrypted on the device first. The key is saved on
 Drime, encrypted with a password that you choose and that isn't sent.</p>
 <p>Drime can see the data of your account, your IP address, how many files there are,
@@ -227,7 +229,9 @@ country.</p>
 <ul>
 <li><strong>On the device</strong>: delete the notebooks and empty the trash, and delete the books.
   Uninstalling the app deletes everything.</li>
-<li><strong>On Nextcloud</strong>: delete the files there.</li>
+<li><strong>On Nextcloud</strong>: what you delete in the app is also deleted there the next time that
+  it syncs, and an empty file stays to tell your other devices. To delete everything,
+  delete the folders "Saber" and "Sapere" there.</li>
 <li><strong>On Drime</strong>: what you delete in the app is also deleted on Drime the next time that
   it syncs. A small file stays there, with its name encrypted and without contents, to
   tell your other devices. When you disconnect the account, the app deletes your
