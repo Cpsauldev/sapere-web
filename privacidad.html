@@ -59,7 +59,7 @@ Orgánica 3/2018 (LOPDGDD).</p>
 </table>
 <p>No hay un delegado de protección de datos, porque no es obligatorio en este caso.</p>
 <p>El desarrollador es responsable de los datos que recibe, que son los de los
-apartados 2.1 a 2.4. En las funciones del apartado 3, tu dispositivo se comunica
+apartados 2.1 a 2.5. En las funciones del apartado 3, tu dispositivo se comunica
 directamente con un servicio que tú eliges, y el desarrollador no recibe nada.
 Cada servicio trata esos datos según su propia política.</p>
 <h2>2. ¿Qué datos recibe el desarrollador, para qué y durante cuánto tiempo?</h2>
@@ -131,6 +131,13 @@ Pages, y GitHub registra la dirección IP de quien la visita por seguridad, seg�
 privacidad</a>.
 El desarrollador no recibe esas direcciones. La base jurídica es el interés legítimo
 en ofrecer la página de forma segura (artículo 6.1.f del RGPD).</p>
+<h3>2.5. Las descargas de F-Droid</h3>
+<p>Si instalas o actualizas Sapere desde su repositorio de F-Droid, la descarga pasa por
+Cloudflare, que trata tu dirección IP para entregarte el archivo y proteger el servicio.
+El desarrollador solo guarda cuántas descargas hay cada día de cada versión, y si se
+hacen con la app F-Droid. No guarda tu dirección IP ni nada que te identifique. La base
+jurídica es el interés legítimo en ofrecer las descargas de forma segura y saber cuántas
+hay (artículo 6.1.f del RGPD).</p>
 <h2>3. ¿Qué datos van a los servicios que tú eliges?</h2>
 <p>Ninguna de estas funciones está activada hasta que la usas.</p>
 <h3>3.1. Sincronización con Nextcloud</h3>
@@ -206,13 +213,17 @@ demás apps no tienen acceso. Si exportas o compartes algo, va a donde tú elija
 <h2>5. ¿A quién se comunican los datos?</h2>
 <p>Los datos que recibe el desarrollador no se venden ni se ceden, salvo obligación
 legal. Los informes de fallos los trata, por encargo del desarrollador,
-<a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.).</p>
+<a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.), y las descargas de
+F-Droid, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> (Cloudflare, Inc.).</p>
 <h2>6. ¿Hay transferencias internacionales?</h2>
 <p>Los informes de fallos se guardan en Alemania. Sentry es una empresa de Estados Unidos
 y podría tratar datos desde allí o desde otros países. Para eso se apoya en el Marco
 de Privacidad de Datos entre la UE y Estados Unidos y en las cláusulas contractuales
 tipo de la Comisión Europea, según explica en <a href="https://sentry.io/astro-assets/trust/International-Data-Transfers-With-Sentry-2025-12-26.pdf">su documento sobre
 transferencias</a>.</p>
+<p>Cloudflare también es una empresa de Estados Unidos, y entrega las descargas desde
+servidores de muchos países. Se apoya en las mismas garantías, según explica en <a href="https://www.cloudflare.com/trust-hub/gdpr/">su
+página sobre el RGPD</a>.</p>
 <p>Los servicios del apartado 3 también pueden tratar datos fuera del Espacio Económico
 Europeo, como OpenAI, Google, Hugging Face y GitHub, y también Ko-fi, PayPal y Stripe si
 das una propina. Lo explican en sus políticas.</p>
