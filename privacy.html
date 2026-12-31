@@ -59,7 +59,7 @@ the Spanish Organic Law 3/2018 (LOPDGDD).</p>
 </table>
 <p>There is no data protection officer, because it isn't mandatory in this case.</p>
 <p>The developer is the controller of the data that they receive, which is the one in
-sections 2.1 to 2.4. With the features in section 3, your device talks directly to a
+sections 2.1 to 2.5. With the features in section 3, your device talks directly to a
 service that you choose, and the developer receives nothing. Each service processes
 that data under its own policy.</p>
 <h2>2. Which data does the developer receive, what for, and for how long?</h2>
@@ -129,6 +129,13 @@ GitHub logs the IP address of its visitors for security, under its <a href="http
 statement</a>.
 The developer doesn't receive those addresses. The legal basis is the legitimate
 interest in offering the page securely (Article 6(1)(f) of the GDPR).</p>
+<h3>2.5. F-Droid downloads</h3>
+<p>If you install or update Sapere from its F-Droid repository, the download goes through
+Cloudflare, which processes your IP address to deliver the file and protect the service.
+The developer only keeps how many downloads each version has per day, and whether they
+are made with the F-Droid app. Your IP address isn't kept, or anything else that
+identifies you. The legal basis is the legitimate interest in offering the downloads
+securely and knowing how many there are (Article 6(1)(f) of the GDPR).</p>
 <h2>3. Which data goes to the services that you choose?</h2>
 <p>None of these features is on until you use it.</p>
 <h3>3.1. Syncing with Nextcloud</h3>
@@ -206,7 +213,9 @@ apps can't access. If you export or share something, it goes where you choose.</
 <h2>5. Who is the data shared with?</h2>
 <p>The data that the developer receives isn't sold or handed over, unless the law
 requires it. <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.) processes
-the crash reports on behalf of the developer.</p>
+the crash reports on behalf of the developer, and
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> (Cloudflare, Inc.) the F-Droid
+downloads.</p>
 <h2>6. Are there international transfers?</h2>
 <p>The crash reports are stored in Germany. Sentry is a company from the United States
 and could process data from there or from other countries. For that it relies on the
@@ -214,6 +223,9 @@ EU-U.S. Data Privacy Framework and on the standard contractual clauses of the Eu
 Commission, as <a href="https://sentry.io/astro-assets/trust/International-Data-Transfers-With-Sentry-2025-12-26.pdf">its document about
 transfers</a>
 explains.</p>
+<p>Cloudflare is also a company from the United States, and delivers the downloads from
+servers in many countries. It relies on the same safeguards, as <a href="https://www.cloudflare.com/trust-hub/gdpr/">its page about the
+GDPR</a> explains.</p>
 <p>The services in section 3 may also process data outside the European Economic Area, such
 as OpenAI, Google, Hugging Face, and GitHub, and so may Ko-fi, PayPal, and Stripe if you
 leave a tip. Their policies explain it.</p>
